@@ -109,7 +109,7 @@ export default function Menu({ operationOverride }) {
           <div className="text-center py-20">
             <p className="text-[#F2F2F2]/40 font-sans text-lg">
               {isUruguai
-                ? "Próximamente — estamos preparando el menú de Montevideo"
+                ? "No hay ítems en esta categoría por ahora"
                 : "Nenhum item encontrado"}
             </p>
           </div>
@@ -161,13 +161,18 @@ export default function Menu({ operationOverride }) {
         </h2>
         <p className="text-[#F2F2F2]/50 font-sans mb-8">
           {isUruguai
-            ? "Pronto podrás venir a probarlo en persona — Montevideo abre en breve"
+            ? "Ya estamos abiertos para delivery en Montevideo — pedí y te lo llevamos"
             : "Venha provar pessoalmente — nenhuma tela captura o aroma"}
         </p>
         {isUruguai ? (
-          <GoldButton to="/uruguai" className="animate-pulse-glow">
-            Quiero ser avisado
-          </GoldButton>
+          <a
+            href={op.orderUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-block px-8 py-3 text-sm font-sans font-semibold tracking-widest uppercase rounded-sm bg-gold text-[#0B0B0B] hover:shadow-[0_0_30px_rgba(212,175,55,0.5)] transition-all duration-300"
+          >
+            Pedí por PedidosYa
+          </a>
         ) : (
           <GoldButton to="/brasil/about" className="animate-pulse-glow">
             Visite-nos Hoje

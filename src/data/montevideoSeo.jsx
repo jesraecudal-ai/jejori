@@ -1,4 +1,6 @@
 // Spanish (Uruguay) content for the Montevideo SEO pages.
+import { operations } from "@/data/operations";
+
 export const SITE = {
   name: "Jejori Asian Haus",
   url: "https://jejori.com",
@@ -16,7 +18,8 @@ export const SITE = {
   hoursSchema: "Mo-Su 11:00-23:00",
   instagram: "https://instagram.com/jejori_uruguay",
   tiktok: "https://tiktok.com/@jejori_uruguay",
-  pedidosya: "https://www.pedidosya.com.uy/",
+  pedidosya: operations.uruguai.orderUrl,
+  openedNote: "Delivery abierto desde el 6 de octubre de 2026",
   rappi: "https://www.rappi.com.uy/",
   mapLink:
     "https://www.google.com/maps/search/?api=1&query=Av.+Uruguay+1453,+Montevideo,+Uruguay",

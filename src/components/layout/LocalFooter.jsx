@@ -37,6 +37,7 @@ export default function LocalFooter() {
             <p className="flex items-start gap-2 text-[#F2F2F2]/70 text-sm">
               <Clock size={15} className="text-gold mt-0.5 shrink-0" /> {SITE.hours}
             </p>
+            <p className="text-gold/80 text-xs ml-6">{SITE.openedNote}</p>
             <a href={`tel:${SITE.phoneTel}`} className="flex items-center gap-2 text-[#F2F2F2]/70 text-sm hover:text-gold">
               <Phone size={15} className="text-gold" /> {SITE.phoneDisplay}
             </a>

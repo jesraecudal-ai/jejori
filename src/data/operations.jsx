@@ -51,24 +51,24 @@ export const operations = {
     lang: "es",
     name: "Uruguai",
     shortName: "Montevideo",
-    tagline: "Próximamente · Em Breve",
+    tagline: "Delivery abierto · Montevideo",
     city: "Montevideo, Uruguay",
     cities: "Montevideo · Uruguay",
     address: "Av. Uruguay 1453 y Dr. Javier Barrios Amorín",
     hours: ["11:00 – 23:00"],
-    upcoming: true,
-    openingNote: "Próximamente — fecha por confirmar",
+    upcoming: false,
+    openingNote: "Delivery abierto desde el 6 de octubre de 2026",
     cardImage:
       "https://media.base44.com/images/public/69f7a7217f4aea931ae30c1c/e4b6fa32a_WhatsAppImage2026-05-03at180310.jpg",
     heroImage:
       "https://media.base44.com/images/public/69f7a7217f4aea931ae30c1c/9dc10e0eb_jejoriuruguay.jpg",
     locations: [],
     hero: {
-      eyebrow: "Próximamente · Montevideo",
+      eyebrow: "Delivery abierto · Montevideo",
       title: "Donde la noche",
       highlight: "encuentra el sabor",
       subtitle:
-        "Una familia filipina trae Asia a Uruguay. Cocina filipina y asiática auténtica, pronto en Montevideo — fecha por confirmar.",
+        "Una familia filipina trae Asia a Uruguay. Cocina filipina y asiática auténtica, ya disponible para delivery en Montevideo.",
     },
     teaser: {
       title: "Una nueva mesa para Uruguay",
@@ -78,28 +78,30 @@ export const operations = {
     serviceModel: {
       title: "Cómo empezamos en Montevideo",
       intro:
-        "Cuando abramos, arrancamos con take-away y entregas a domicilio. Dine-in aún no está confirmado — depende del local que consigamos.",
-      takeAway: { label: "Take-away", desc: "Retirá tu pedido en el punto de Montevideo que confirmaremos al abrir." },
-      delivery: { label: "Entregas a domicilio", desc: "Pedidos por delivery (PedidosYa y otros en evaluación)." },
+        "Ya estamos abiertos para delivery y take-away en Montevideo. Dine-in aún no está confirmado — depende del local que consigamos.",
+      takeAway: { label: "Take-away", desc: "Retirá tu pedido en Av. Uruguay 1453, Centro de Montevideo." },
+      delivery: { label: "Entregas a domicilio", desc: "Pedidos por PedidosYa. Delivery abierto desde el 6 de octubre de 2026." },
       dineIn: { label: "Dine-in", desc: "Aún no confirmado — por depender, en cuanto tengamos un local apto lo habilitamos." },
     },
     notify: {
       title: "Quiero ser avisado",
-      subtitle: "Dejanos tu mail y te avisamos cuando abra Jejori Montevideo",
+      subtitle: "Dejanos tu mail y te avisamos cuando habilitemos el salón",
       namePlaceholder: "Tu nombre *",
       emailPlaceholder: "Email *",
       submit: "Quiero ser avisado",
-      success: "¡ Gracias ! Te avisaremos en cuanto abra.",
+      success: "¡ Gracias ! Te avisamos en cuanto habilitemos el salón.",
     },
+    orderUrl:
+      "https://www.pedidosya.com.uy/restaurantes/montevideo/jejori-18d4767e-dc09-42de-903e-f556371aecf2-menu",
     social: {
       instagram: "https://instagram.com/jejori_uruguay",
       tiktok: "https://tiktok.com/@jejori_uruguay",
       handle: "@jejori_uruguay",
     },
     footerTitle: "Ubicación",
-    footerHoursTitle: "Próximamente · fecha por confirmar",
+    footerHoursTitle: "Delivery abierto desde el 6 de octubre de 2026",
     taglineFooter:
-      "Donde la noche encuentra el sabor. Cocina asiática y filipina auténtica, pronto en Montevideo.",
+      "Donde la noche encuentra el sabor. Cocina asiática y filipina auténtica, ya disponible para delivery en Montevideo.",
   },
 };
 

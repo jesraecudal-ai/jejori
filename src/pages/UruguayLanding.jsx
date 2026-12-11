@@ -5,7 +5,6 @@ import { useOperation } from "@/lib/OperationContext";
 import { setMeta } from "@/lib/seo";
 import { operations } from "@/data/operations";
 import GoldButton from "@/components/shared/GoldButton";
-import BlurredAddress from "@/components/shared/BlurredAddress";
 import { Loader2, CheckCircle, MapPin, Clock } from "lucide-react";
 
 const op = operations.uruguai;
@@ -18,8 +17,8 @@ export default function UruguayLanding() {
 
   useEffect(() => {
     setMeta(
-      "Jejori Asian Haus Montevideo — Próximamente en Uruguay",
-      "Jejori Asian Haus Montevideo — cocina filipina y asiática auténtica, próximamente en Uruguay. Anotate para ser avisado de la apertura."
+      "Jejori Asian Haus Montevideo — Delivery abierto",
+      "Jejori Asian Haus Montevideo — cocina filipina y asiática auténtica, con delivery abierto desde el 6 de octubre de 2026. Pedí por PedidosYa."
     );
     setOperation("uruguai");
   }, [setOperation]);
@@ -125,8 +124,8 @@ export default function UruguayLanding() {
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
             {[
-              { ...op.serviceModel.takeAway, badge: "Disponible al abrir" },
-              { ...op.serviceModel.delivery, badge: "Disponible al abrir" },
+              { ...op.serviceModel.takeAway, badge: "Disponible ahora" },
+              { ...op.serviceModel.delivery, badge: "Disponible ahora" },
               { ...op.serviceModel.dineIn, badge: "Por confirmar" },
             ].map((s) => (
               <div
@@ -212,10 +211,7 @@ export default function UruguayLanding() {
           {op.city}
         </p>
         <div className="max-w-md mx-auto space-y-2">
-          <BlurredAddress
-            address={op.address}
-            className="text-[#F2F2F2]/70 font-sans text-base"
-          />
+          <p className="text-[#F2F2F2]/70 font-sans text-base">{op.address}</p>
           <div className="flex items-center justify-center gap-2 text-gold/80 font-sans text-sm">
             <Clock size={14} />
             <span>11:00 – 23:00</span>

@@ -3,7 +3,6 @@ import { Link, useNavigate } from "react-router-dom";
 import { MapPin, Clock, Instagram, Phone, ArrowLeftRight } from "lucide-react";
 import { useOperation } from "@/lib/OperationContext";
 import { operations } from "@/data/operations";
-import BlurredAddress from "@/components/shared/BlurredAddress";
 
 export default function Footer() {
   const { operation } = useOperation();
@@ -43,12 +42,9 @@ export default function Footer() {
                   <MapPin size={16} className="text-gold mt-1 shrink-0" />
                   <div>
                     <p className="text-[#F2F2F2]/80 text-sm font-sans font-medium">Montevideo</p>
-                    <BlurredAddress
-                      address={op.address}
-                      className="text-[#F2F2F2]/45 text-xs font-sans mt-1 block"
-                    />
+                    <p className="text-[#F2F2F2]/45 text-xs font-sans mt-1">{op.address}</p>
                     <p className="text-[#D4AF37]/70 text-xs font-sans mt-2 inline-block border border-[#D4AF37]/30 px-2 py-0.5 rounded-sm tracking-widest uppercase">
-                      ✦ Em Breve / Próximamente
+                      ✦ Delivery abierto
                     </p>
                   </div>
                 </div>
