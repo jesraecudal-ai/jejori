@@ -26,7 +26,7 @@ export default function Footer() {
               {op.taglineFooter}
             </p>
             <button
-              onClick={() => navigate("/")}
+              onClick={() => navigate("/elegir-casa")}
               className="mt-4 flex items-center gap-1.5 text-[#D4AF37]/60 hover:text-gold text-[10px] font-sans font-semibold tracking-widest uppercase transition-colors"
             >
               <ArrowLeftRight size={11} />

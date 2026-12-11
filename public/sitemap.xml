@@ -1,14 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://jejori.com/</loc><priority>1.0</priority></url>
-  <url><loc>https://jejori.com/brasil</loc><priority>0.9</priority></url>
-  <url><loc>https://jejori.com/brasil/menu</loc><priority>0.8</priority></url>
-  <url><loc>https://jejori.com/brasil/about</loc><priority>0.6</priority></url>
-  <url><loc>https://jejori.com/brasil/blog</loc><priority>0.6</priority></url>
-  <url><loc>https://jejori.com/brasil/franchise</loc><priority>0.4</priority></url>
-  <url><loc>https://jejori.com/uruguai</loc><priority>0.9</priority></url>
-  <url><loc>https://jejori.com/uruguai/menu</loc><priority>0.8</priority></url>
-  <url><loc>https://jejori.com/uruguai/about</loc><priority>0.6</priority></url>
-  <url><loc>https://jejori.com/uruguai/blog</loc><priority>0.6</priority></url>
-  <url><loc>https://jejori.com/uruguai/franchise</loc><priority>0.4</priority></url>
+  <url><loc>https://jejori.com/gyozas</loc><priority>0.9</priority></url>
+  <url><loc>https://jejori.com/siomai</loc><priority>0.9</priority></url>
+  <url><loc>https://jejori.com/siopao</loc><priority>0.8</priority></url>
+  <url><loc>https://jejori.com/xiao-long-bao</loc><priority>0.8</priority></url>
+  <url><loc>https://jejori.com/arrolladitos-de-cerdo-lumpia</loc><priority>0.8</priority></url>
+  <url><loc>https://jejori.com/blog/mejores-dim-sum-montevideo</loc><priority>0.7</priority></url>
+  <url><loc>https://jejori.com/menu</loc><priority>0.7</priority></url>
+  <url><loc>https://jejori.com/uruguai</loc><priority>0.6</priority></url>
+  <url><loc>https://jejori.com/uruguai/menu</loc><priority>0.6</priority></url>
+  <url><loc>https://jejori.com/uruguai/blog</loc><priority>0.5</priority></url>
+  <url><loc>https://jejori.com/brasil</loc><priority>0.5</priority></url>
+  <url><loc>https://jejori.com/brasil/menu</loc><priority>0.5</priority></url>
+  <url><loc>https://jejori.com/brasil/about</loc><priority>0.4</priority></url>
+  <url><loc>https://jejori.com/brasil/blog</loc><priority>0.4</priority></url>
+  <url><loc>https://jejori.com/brasil/franchise</loc><priority>0.3</priority></url>
 </urlset>

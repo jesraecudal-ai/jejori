@@ -8,8 +8,12 @@ import UserNotRegisteredError from '@/components/UserNotRegisteredError';
 import { OperationProvider } from '@/lib/OperationContext';
 
 import Layout from './components/layout/Layout';
+import SeoLayout from './components/layout/SeoLayout';
 import CountryRoute from '@/components/CountryRoute';
 import OperationSelector from './pages/OperationSelector';
+import MontevideoHome from './pages/MontevideoHome';
+import DishPage from './pages/DishPage';
+import BlogMejoresDimSum from './pages/BlogMejoresDimSum';
 import BrazilLanding from './pages/BrazilLanding';
 import UruguayLanding from './pages/UruguayLanding';
 import Menu from './pages/Menu';
@@ -41,7 +45,16 @@ const AuthenticatedApp = () => {
 
   return (
     <Routes>
-      <Route path="/" element={<OperationSelector />} />
+      <Route element={<SeoLayout />}>
+        <Route path="/" element={<MontevideoHome />} />
+        <Route path="/gyozas" element={<DishPage slug="gyozas" />} />
+        <Route path="/siomai" element={<DishPage slug="siomai" />} />
+        <Route path="/siopao" element={<DishPage slug="siopao" />} />
+        <Route path="/xiao-long-bao" element={<DishPage slug="xiao-long-bao" />} />
+        <Route path="/arrolladitos-de-cerdo-lumpia" element={<DishPage slug="arrolladitos-de-cerdo-lumpia" />} />
+        <Route path="/blog/mejores-dim-sum-montevideo" element={<BlogMejoresDimSum />} />
+      </Route>
+      <Route path="/elegir-casa" element={<OperationSelector />} />
       <Route element={<Layout />}>
         <Route path="/brasil" element={<BrazilLanding />} />
         <Route path="/uruguai" element={<UruguayLanding />} />

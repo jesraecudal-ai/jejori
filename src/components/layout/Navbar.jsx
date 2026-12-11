@@ -23,6 +23,10 @@ export default function Navbar() {
     setMobileOpen(false);
   }, [location]);
 
+  useEffect(() => {
+    document.documentElement.lang = operation === "uruguai" ? "es-UY" : "pt-BR";
+  }, [operation]);
+
   // hide navbar on the selector screen
   if (location.pathname === "/") return null;
 
@@ -62,7 +66,7 @@ export default function Navbar() {
             />
           </Link>
           <button
-            onClick={() => navigate("/")}
+            onClick={() => navigate("/elegir-casa")}
             title="Trocar operação / Cambiar operación"
             className="hidden lg:flex items-center gap-1.5 text-[#D4AF37]/60 hover:text-gold text-[10px] font-sans font-semibold tracking-widest uppercase transition-colors"
           >
@@ -141,7 +145,7 @@ export default function Navbar() {
                 {contactLabel}
               </Link>
               <button
-                onClick={() => navigate("/")}
+                onClick={() => navigate("/elegir-casa")}
                 className="flex items-center gap-2 text-[#D4AF37]/70 hover:text-gold text-xs font-sans font-semibold tracking-widest uppercase mt-3"
               >
                 <ArrowLeftRight size={12} />
