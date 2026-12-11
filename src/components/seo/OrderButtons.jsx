@@ -26,12 +26,12 @@ export default function OrderButtons({ compact = false }) {
       </a>
       {!compact && (
         <a
-          href={SITE.whatsapp}
+          href={SITE.whatsappOrder}
           target="_blank"
           rel="noopener noreferrer"
           className={`${base} border border-[#D4AF37]/25 text-[#F2F2F2]/80 hover:border-gold/60`}
         >
-          <Phone size={13} /> {SITE.phoneDisplay}
+          <Phone size={13} /> Retiro por WhatsApp
         </a>
       )}
     </div>

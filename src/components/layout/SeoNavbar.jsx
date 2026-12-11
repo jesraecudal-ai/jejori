@@ -48,7 +48,7 @@ export default function SeoNavbar() {
             rel="noopener noreferrer"
             className="bg-gold text-[#0B0B0B] px-5 py-2.5 text-[11px] font-sans font-bold tracking-widest uppercase rounded-sm"
           >
-            Pedir por WhatsApp
+            Pre-pedidos por WhatsApp
           </a>
         </div>
 

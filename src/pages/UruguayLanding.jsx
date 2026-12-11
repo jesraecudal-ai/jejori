@@ -17,8 +17,8 @@ export default function UruguayLanding() {
 
   useEffect(() => {
     setMeta(
-      "Jejori Asian Haus Montevideo — Delivery abierto",
-      "Jejori Asian Haus Montevideo — cocina filipina y asiática auténtica, con delivery abierto desde el 6 de octubre de 2026. Pedí por PedidosYa."
+      "Jejori Asian Haus Montevideo — Pre-pedidos",
+      "Jejori Asian Haus Montevideo — cocina filipina y asiática auténtica. Por ahora solo pre-pedidos: delivery por PedidosYa o Rappi y retiro por WhatsApp. Aún no abrimos al público."
     );
     setOperation("uruguai");
   }, [setOperation]);
@@ -124,26 +124,26 @@ export default function UruguayLanding() {
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
             {[
-              { ...op.serviceModel.takeAway, badge: "Disponible ahora" },
-              { ...op.serviceModel.delivery, badge: "Disponible ahora" },
-              { ...op.serviceModel.dineIn, badge: "Por confirmar" },
+              { ...op.serviceModel.takeAway, badge: "Con pre-pedido" },
+              { ...op.serviceModel.delivery, badge: "Con pre-pedido" },
+              { ...op.serviceModel.dineIn, badge: "Aún no disponible" },
             ].map((s) => (
               <div
                 key={s.label}
                 className={`border rounded-lg p-6 transition-all duration-500 hover:border-gold/40 ${
-                  s.badge === "Por confirmar"
+                  s.badge === "Aún no disponible"
                     ? "border-[#D4AF37]/15 opacity-70 hover:opacity-100"
                     : "border-[#D4AF37]/25 hover:shadow-[0_0_24px_rgba(212,175,55,0.08)]"
                 }`}
               >
                 <span
                   className={`inline-block text-[10px] font-sans font-bold tracking-widest uppercase px-3 py-1 rounded-sm mb-4 ${
-                    s.badge === "Por confirmar"
+                    s.badge === "Aún no disponible"
                       ? "bg-muted text-[#F2F2F2]/50"
                       : "bg-gold/15 border border-gold/30 text-gold"
                   }`}
                 >
-                  {s.badge === "Por confirmar" ? "✦ Por confirmar" : "✓ " + s.badge}
+                  {s.badge === "Aún no disponible" ? "✦ Aún no disponible" : "✓ " + s.badge}
                 </span>
                 <h3 className="font-serif text-xl font-bold text-[#F2F2F2] mb-2">{s.label}</h3>
                 <p className="text-[#F2F2F2]/50 font-sans text-sm leading-relaxed">{s.desc}</p>

@@ -44,7 +44,7 @@ export default function Footer() {
                     <p className="text-[#F2F2F2]/80 text-sm font-sans font-medium">Montevideo</p>
                     <p className="text-[#F2F2F2]/45 text-xs font-sans mt-1">{op.address}</p>
                     <p className="text-[#D4AF37]/70 text-xs font-sans mt-2 inline-block border border-[#D4AF37]/30 px-2 py-0.5 rounded-sm tracking-widest uppercase">
-                      ✦ Delivery abierto
+                      ✦ Pre-pedidos
                     </p>
                   </div>
                 </div>

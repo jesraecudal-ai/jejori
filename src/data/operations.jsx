@@ -51,24 +51,24 @@ export const operations = {
     lang: "es",
     name: "Uruguai",
     shortName: "Montevideo",
-    tagline: "Delivery abierto · Montevideo",
+    tagline: "Pre-pedidos · Montevideo",
     city: "Montevideo, Uruguay",
     cities: "Montevideo · Uruguay",
     address: "Av. Uruguay 1453 y Dr. Javier Barrios Amorín",
     hours: ["11:00 – 23:00"],
     upcoming: false,
-    openingNote: "Delivery abierto desde el 6 de octubre de 2026",
+    openingNote: "Pre-pedidos abiertos · aún no abierto al público",
     cardImage:
       "https://media.base44.com/images/public/69f7a7217f4aea931ae30c1c/e4b6fa32a_WhatsAppImage2026-05-03at180310.jpg",
     heroImage:
       "https://media.base44.com/images/public/69f7a7217f4aea931ae30c1c/9dc10e0eb_jejoriuruguay.jpg",
     locations: [],
     hero: {
-      eyebrow: "Delivery abierto · Montevideo",
+      eyebrow: "Pre-pedidos · Montevideo",
       title: "Donde la noche",
       highlight: "encuentra el sabor",
       subtitle:
-        "Una familia filipina trae Asia a Uruguay. Cocina filipina y asiática auténtica, ya disponible para delivery en Montevideo.",
+        "Una familia filipina trae Asia a Uruguay. Por ahora solo pre-pedidos: delivery por PedidosYa o Rappi y retiro por WhatsApp.",
     },
     teaser: {
       title: "Una nueva mesa para Uruguay",
@@ -76,12 +76,12 @@ export const operations = {
         "Antes de Singapur, antes de Hong Kong, antes de Brasil y Uruguay — hay una familia filipina. Portamos una identidad cultural rica y la traemos a Montevideo: dim sum en el corazón, sin fronteras en el menú, raigambre filipina lo primero.",
     },
     serviceModel: {
-      title: "Cómo empezamos en Montevideo",
+      title: "Cómo pedir en Montevideo",
       intro:
-        "Ya estamos abiertos para delivery y take-away en Montevideo. Dine-in aún no está confirmado — depende del local que consigamos.",
-      takeAway: { label: "Take-away", desc: "Retirá tu pedido en Av. Uruguay 1453, Centro de Montevideo." },
-      delivery: { label: "Entregas a domicilio", desc: "Pedidos por PedidosYa. Delivery abierto desde el 6 de octubre de 2026." },
-      dineIn: { label: "Dine-in", desc: "Aún no confirmado — por depender, en cuanto tengamos un local apto lo habilitamos." },
+        "Todavía no abrimos al público: trabajamos solo con pre-pedidos. Delivery a domicilio por PedidosYa o Rappi, y retiro en Av. Uruguay 1453 coordinado por WhatsApp.",
+      takeAway: { label: "Retiro (pre-pedido)", desc: "Coordinás día y horario por WhatsApp y retirás en Av. Uruguay 1453, Centro de Montevideo." },
+      delivery: { label: "Delivery a domicilio", desc: "Pedís por PedidosYa o Rappi y te lo llevamos en Montevideo." },
+      dineIn: { label: "Salón", desc: "Aún no abierto al público. Cuando habilitemos el salón te avisamos." },
     },
     notify: {
       title: "Quiero ser avisado",
@@ -99,9 +99,9 @@ export const operations = {
       handle: "@jejori_uruguay",
     },
     footerTitle: "Ubicación",
-    footerHoursTitle: "Delivery abierto desde el 6 de octubre de 2026",
+    footerHoursTitle: "Pre-pedidos abiertos · aún no abierto al público",
     taglineFooter:
-      "Donde la noche encuentra el sabor. Cocina asiática y filipina auténtica, ya disponible para delivery en Montevideo.",
+      "Donde la noche encuentra el sabor. Cocina asiática y filipina auténtica, con pre-pedidos para delivery y retiro en Montevideo.",
   },
 };
 

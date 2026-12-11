@@ -10,6 +10,8 @@ export const SITE = {
   phoneDisplay: "097 282 938",
   phoneTel: "+59897282938",
   whatsapp: "https://wa.me/59897282938",
+  whatsappOrder:
+    "https://wa.me/59897282938?text=Hola%20Jejori%2C%20quiero%20hacer%20un%20pre-pedido%20para%20retirar",
   street: "Av. Uruguay 1453",
   locality: "Montevideo",
   region: "Montevideo",
@@ -19,7 +21,7 @@ export const SITE = {
   instagram: "https://instagram.com/jejori_uruguay",
   tiktok: "https://tiktok.com/@jejori_uruguay",
   pedidosya: operations.uruguai.orderUrl,
-  openedNote: "Delivery abierto desde el 6 de octubre de 2026",
+  openedNote: "Pre-pedidos abiertos · aún no abierto al público",
   rappi: "https://www.rappi.com.uy/",
   mapLink:
     "https://www.google.com/maps/search/?api=1&query=Av.+Uruguay+1453,+Montevideo,+Uruguay",
@@ -30,13 +32,13 @@ export const SITE = {
 export const HOME = {
   title: "Dim Sum en Montevideo | Jejori Asian Haus",
   description:
-    "Dim sum artesanal y comida filipina en el Centro de Montevideo. Gyozas, siomai, siopao, xiao long bao y arrolladitos de cerdo hechos a mano. Pedí por PedidosYa o Rappi.",
+    "Dim sum artesanal y comida filipina en el Centro de Montevideo. Pre-pedidos para delivery por PedidosYa o Rappi y retiro por WhatsApp. Aún no abrimos al público.",
   h1: "Dim sum artesanal y comida filipina en Montevideo",
   heroImage: "https://media.base44.com/images/public/69f7a7217f4aea931ae30c1c/9dc10e0eb_jejoriuruguay.jpg",
   heroAlt: "Mesa de dim sum de Jejori Asian Haus en Montevideo con dumplings al vapor",
   intro: [
     "Jejori Asian Haus es una casa de dim sum y cocina filipina en el Centro de Montevideo. Nacimos en una cocina familiar, con recetas que pasaron de mano en mano antes de llegar a Brasil y ahora a Uruguay. Todo lo que servimos se arma a mano cada día: gyozas, siomai, siopao, xiao long bao y arrolladitos de cerdo.",
-    "Nos vas a encontrar en Av. Uruguay 1453, a pasos del Centro, con take-away y delivery por PedidosYa y Rappi. La idea es simple: que puedas comer dim sum fresco, hecho el mismo día, sin tener que sentarte en un salón formal ni esperar una ocasión especial.",
+    "Nos vas a encontrar en Av. Uruguay 1453, a pasos del Centro. Todavía no abrimos al público: tomamos pre-pedidos para delivery por PedidosYa o Rappi, y para retirar en el local coordinando día y horario por WhatsApp. La idea es simple: dim sum fresco, hecho el mismo día, sin esperar una ocasión especial.",
     "Nuestra cocina mezcla tres influencias que conviven en la mesa filipina: la china del vapor y los dumplings, la japonesa del gyoza y la filipina del adobo, el siopao y la lumpia. El resultado es un menú corto, honesto y pensado para compartir en el centro de la mesa.",
   ],
 };
@@ -118,7 +120,7 @@ export const dishes = [
       "Cocción al vapor",
       "Ideal para take-away",
     ],
-    orderNote: "Disponible para take-away y delivery. Precios en PedidosYa y Rappi.",
+    orderNote: "Con pre-pedido: retiro en el local o delivery. Precios en PedidosYa y Rappi.",
   },
   {
     slug: "xiao-long-bao",
@@ -205,7 +207,7 @@ export const BLOG = {
   faqs: [
     {
       q: "¿Dónde comer dim sum en Montevideo?",
-      a: "En Jejori Asian Haus, Av. Uruguay 1453, Centro de Montevideo. Trabajamos con take-away y delivery por PedidosYa y Rappi.",
+      a: "En Jejori Asian Haus, Av. Uruguay 1453, Centro de Montevideo. Por ahora solo pre-pedidos: delivery por PedidosYa o Rappi y retiro coordinado por WhatsApp. Aún no abrimos al público.",
     },
     {
       q: "¿Cuál es la diferencia entre siomai y xiao long bao?",
@@ -213,7 +215,7 @@ export const BLOG = {
     },
     {
       q: "¿Se puede pedir dim sum para llevar?",
-      a: "Sí. Todos nuestros dumplings salen para take-away y delivery. Los pedidos grandes se coordinan por WhatsApp.",
+      a: "Sí, con pre-pedido: delivery por PedidosYa o Rappi y retiro en Av. Uruguay 1453 coordinado por WhatsApp. Los pedidos grandes se piden con un día de aviso.",
     },
     {
       q: "¿Hay opciones sin cerdo?",

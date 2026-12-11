@@ -35,7 +35,7 @@ export const blogPosts = [
     faqs: [
       {
         q: "¿Dónde hay comida asiática en el Centro de Montevideo?",
-        a: "En Jejori Asian Haus, Av. Uruguay 1453. Trabajamos con take-away y delivery por PedidosYa y Rappi, todos los días de 11:00 a 23:00.",
+        a: "En Jejori Asian Haus, Av. Uruguay 1453. Por ahora solo pre-pedidos: delivery por PedidosYa o Rappi y retiro por WhatsApp, todos los días de 11:00 a 23:00.",
       },
       {
         q: "¿Qué diferencia hay entre comida china, japonesa y filipina?",
@@ -43,7 +43,7 @@ export const blogPosts = [
       },
       {
         q: "¿Se puede pedir comida asiática por delivery en Montevideo?",
-        a: "Sí. Estamos en PedidosYa y Rappi desde el 6 de octubre de 2026, con entrega a domicilio y opción de retiro en el local.",
+        a: "Sí, con pre-pedido. Pedís por PedidosYa o Rappi para delivery, o coordinás el retiro en Av. Uruguay 1453 por WhatsApp. Aún no abrimos al público.",
       },
       {
         q: "¿Cuánto sale comer dim sum en Montevideo?",
@@ -76,7 +76,7 @@ export const blogPosts = [
       },
       {
         heading: "Dónde probarla en Montevideo",
-        body: "En Jejori Asian Haus, Av. Uruguay 1453, en el Centro. Servimos siomai, siopao, arrolladitos de cerdo y dim sum chino en la misma mesa, porque así se come en Filipinas: todo junto, compartido y sin ceremonia. Take-away y delivery por PedidosYa y Rappi.",
+        body: "En Jejori Asian Haus, Av. Uruguay 1453, en el Centro. Servimos siomai, siopao, arrolladitos de cerdo y dim sum chino en la misma mesa, porque así se come en Filipinas: todo junto, compartido y sin ceremonia. Por ahora solo pre-pedidos: delivery por PedidosYa o Rappi y retiro coordinado por WhatsApp.",
       },
     ],
     closing:
@@ -84,7 +84,7 @@ export const blogPosts = [
     faqs: [
       {
         q: "¿Dónde comer comida filipina en Montevideo?",
-        a: "En Jejori Asian Haus, Av. Uruguay 1453, Centro de Montevideo. Take-away y delivery por PedidosYa y Rappi, todos los días de 11:00 a 23:00.",
+        a: "En Jejori Asian Haus, Av. Uruguay 1453, Centro de Montevideo. Pre-pedidos todos los días de 11:00 a 23:00: delivery por PedidosYa o Rappi y retiro por WhatsApp. Aún no abrimos al público.",
       },
       {
         q: "¿Qué es el adobo filipino?",
@@ -145,7 +145,7 @@ export const blogPosts = [
       },
       {
         q: "¿Se puede pedir dim sum para llevar en Montevideo?",
-        a: "Sí. Todo nuestro dim sum sale para take-away y delivery por PedidosYa y Rappi. Los pedidos grandes se coordinan por WhatsApp.",
+        a: "Sí, con pre-pedido: delivery por PedidosYa o Rappi y retiro en Av. Uruguay 1453 coordinado por WhatsApp. Los pedidos grandes se piden con un día de aviso.",
       },
     ],
   },
@@ -174,7 +174,7 @@ export const blogPosts = [
       },
       {
         heading: "Horarios, zonas y pedidos grandes",
-        body: "Abrimos todos los días de 11:00 a 23:00 y estamos en PedidosYa y Rappi desde el 6 de octubre de 2026. Para pedidos grandes —cumpleaños, oficinas, reuniones— conviene escribirnos por WhatsApp con un día de aviso así la cocina produce a tiempo.",
+        body: "Tomamos pre-pedidos todos los días de 11:00 a 23:00: por PedidosYa y Rappi para delivery, y por WhatsApp para retiro. Para pedidos grandes —cumpleaños, oficinas, reuniones— conviene escribirnos con un día de aviso así la cocina produce a tiempo.",
       },
     ],
     closing:
@@ -182,7 +182,7 @@ export const blogPosts = [
     faqs: [
       {
         q: "¿Hacen delivery de comida asiática en Montevideo?",
-        a: "Sí, todos los días de 11:00 a 23:00 por PedidosYa y Rappi, con retiro disponible en Av. Uruguay 1453.",
+        a: "Sí, todos los días de 11:00 a 23:00 por PedidosYa y Rappi. El retiro en Av. Uruguay 1453 se coordina por WhatsApp con pre-pedido.",
       },
       {
         q: "¿Cómo recalentar dumplings al vapor?",

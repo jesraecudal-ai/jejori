@@ -9,6 +9,7 @@ import GoldButton from "../components/shared/GoldButton";
 import { Loader2 } from "lucide-react";
 import { useOperation } from "@/lib/OperationContext";
 import { operations } from "@/data/operations";
+import { SITE } from "@/data/montevideoSeo";
 
 const categoryLabels = {
   dumplings: "Dumplings",
@@ -72,7 +73,7 @@ export default function Menu({ operationOverride }) {
         </p>
         {isUruguai && (
           <p className="text-gold font-sans text-sm tracking-widest uppercase mt-4">
-            Disponible en PedidosYa y Rappi
+            Pre-pedidos · delivery y retiro
           </p>
         )}
         <div className="flex items-center justify-center gap-4 mt-6">
@@ -161,18 +162,28 @@ export default function Menu({ operationOverride }) {
         </h2>
         <p className="text-[#F2F2F2]/50 font-sans mb-8">
           {isUruguai
-            ? "Ya estamos abiertos para delivery en Montevideo — pedí y te lo llevamos"
+            ? "Aún no abrimos al público: pedí por PedidosYa o coordiná tu retiro por WhatsApp"
             : "Venha provar pessoalmente — nenhuma tela captura o aroma"}
         </p>
         {isUruguai ? (
-          <a
-            href={op.orderUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-block px-8 py-3 text-sm font-sans font-semibold tracking-widest uppercase rounded-sm bg-gold text-[#0B0B0B] hover:shadow-[0_0_30px_rgba(212,175,55,0.5)] transition-all duration-300"
-          >
-            Pedí por PedidosYa
-          </a>
+          <div className="flex flex-wrap items-center justify-center gap-3">
+            <a
+              href={op.orderUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-block px-8 py-3 text-sm font-sans font-semibold tracking-widest uppercase rounded-sm bg-gold text-[#0B0B0B] hover:shadow-[0_0_30px_rgba(212,175,55,0.5)] transition-all duration-300"
+            >
+              Pedí por PedidosYa
+            </a>
+            <a
+              href={SITE.whatsappOrder}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-block px-8 py-3 text-sm font-sans font-semibold tracking-widest uppercase rounded-sm border border-gold/50 text-gold hover:bg-gold/10 transition-all duration-300"
+            >
+              Retiro por WhatsApp
+            </a>
+          </div>
         ) : (
           <GoldButton to="/brasil/about" className="animate-pulse-glow">
             Visite-nos Hoje

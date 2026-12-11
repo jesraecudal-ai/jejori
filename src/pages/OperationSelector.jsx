@@ -18,7 +18,7 @@ const allBranches = [
     address: "Uruguay",
     fullAddress: operations.uruguai.address,
     hours: operations.uruguai.hours,
-    badge: "Delivery abierto",
+    badge: "Pre-pedidos",
     operationKey: "uruguai",
     cardImage: "https://media.base44.com/images/public/69f7a7217f4aea931ae30c1c/94a6475f8_motnevideo.jpg",
     upcoming: false,

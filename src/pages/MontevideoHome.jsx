@@ -50,14 +50,14 @@ export default function MontevideoHome() {
         <div className="absolute inset-0 bg-gradient-to-t from-[#0B0B0B] via-[#0B0B0B]/70 to-[#0B0B0B]/30" />
         <div className="relative z-10 max-w-5xl mx-auto px-5 pb-16 w-full">
           <p className="text-gold text-[11px] font-sans font-bold tracking-[0.3em] uppercase mb-4">
-            Centro de Montevideo · Av. Uruguay 1453
+            Pre-pedidos · Centro de Montevideo · Av. Uruguay 1453
           </p>
           <h1 className="font-serif text-4xl md:text-6xl font-bold leading-tight max-w-3xl">
             {HOME.h1}
           </h1>
           <p className="text-[#F2F2F2]/70 text-base md:text-lg mt-5 max-w-2xl">
-            Gyozas, siomai, siopao, xiao long bao y arrolladitos de cerdo, armados a mano todos los días. Take-away y
-            delivery en Montevideo.
+            Gyozas, siomai, siopao, xiao long bao y arrolladitos de cerdo, armados a mano todos los días. Por ahora
+            solo pre-pedidos: delivery por PedidosYa o Rappi y retiro por WhatsApp.
           </p>
           <div className="mt-8">
             <OrderButtons />
