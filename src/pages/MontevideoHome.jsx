@@ -3,6 +3,7 @@ import { MapPin, Clock, Phone } from "lucide-react";
 import SeoHead from "@/components/seo/SeoHead";
 import OrderButtons from "@/components/seo/OrderButtons";
 import DishGrid from "@/components/seo/DishGrid";
+import BlogLinks from "@/components/seo/BlogLinks";
 import { HOME, SITE } from "@/data/montevideoSeo";
 
 const restaurantJsonLd = {
@@ -78,6 +79,14 @@ export default function MontevideoHome() {
       <section className="max-w-7xl mx-auto px-5 pb-16">
         <h2 className="font-serif text-3xl md:text-4xl font-bold text-[#F2F2F2] mb-8">Qué vas a probar</h2>
         <DishGrid />
+      </section>
+
+      <section className="max-w-7xl mx-auto px-5 pb-16">
+        <h2 className="font-serif text-3xl md:text-4xl font-bold text-[#F2F2F2] mb-2">Guías para elegir mejor</h2>
+        <p className="text-[#F2F2F2]/50 text-sm mb-8">
+          Qué pedir, cómo se come y dónde encontrar comida asiática en Montevideo.
+        </p>
+        <BlogLinks />
       </section>
 
       <section className="border-y border-[#D4AF37]/10 bg-[#0F0F0F]">

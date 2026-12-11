@@ -14,6 +14,7 @@ import OperationSelector from './pages/OperationSelector';
 import MontevideoHome from './pages/MontevideoHome';
 import DishPage from './pages/DishPage';
 import BlogMejoresDimSum from './pages/BlogMejoresDimSum';
+import BlogPostSeo from './pages/BlogPostSeo';
 import BrazilLanding from './pages/BrazilLanding';
 import UruguayLanding from './pages/UruguayLanding';
 import Menu from './pages/Menu';
@@ -53,6 +54,11 @@ const AuthenticatedApp = () => {
         <Route path="/xiao-long-bao" element={<DishPage slug="xiao-long-bao" />} />
         <Route path="/arrolladitos-de-cerdo-lumpia" element={<DishPage slug="arrolladitos-de-cerdo-lumpia" />} />
         <Route path="/blog/mejores-dim-sum-montevideo" element={<BlogMejoresDimSum />} />
+        <Route path="/blog/donde-comer-comida-asiatica-montevideo" element={<BlogPostSeo slug="donde-comer-comida-asiatica-montevideo" />} />
+        <Route path="/blog/comida-filipina-montevideo" element={<BlogPostSeo slug="comida-filipina-montevideo" />} />
+        <Route path="/blog/que-es-el-dim-sum" element={<BlogPostSeo slug="que-es-el-dim-sum" />} />
+        <Route path="/blog/delivery-comida-asiatica-montevideo" element={<BlogPostSeo slug="delivery-comida-asiatica-montevideo" />} />
+        <Route path="/blog/kamayan-comida-filipina-manos" element={<BlogPostSeo slug="kamayan-comida-filipina-manos" />} />
       </Route>
       <Route path="/elegir-casa" element={<OperationSelector />} />
       <Route element={<Layout />}>
