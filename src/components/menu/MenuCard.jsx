@@ -17,20 +17,21 @@ const tagLabels = {
 
 export default function MenuCard({ item, index, view = "visual", isUruguai = false, usdRate = null }) {
   const usdFromUyu = (uyu) => (usdRate && uyu ? (uyu * usdRate).toFixed(2) : null);
-  // Uruguay prices live on PedidosYa / Rappi, so none are shown on the site.
-  const priceDisplay = isUruguai
-    ? null
-    : item.price
+
+  // Uruguay prices are in pesos (UYU), with a live USD reference.
+  const priceDisplay = item.price
     ? isUruguai
       ? `$U ${item.price.toFixed(0)}${usdFromUyu(item.price) ? ` · ≈ US$ ${usdFromUyu(item.price)}` : ""}`
       : `R$ ${item.price.toFixed(2)}`
     : item.variants?.[0]?.split(" - ")[1] || "—";
 
-  // Uruguay variants embed the peso price (e.g. "3 pcs - 19.9"); append a live USD equiv.
+  // Uruguay variants carry their own price (e.g. "10 pzs - 829").
   const fmtVariant = (v) => {
-    if (!isUruguai) return v;
-    const m = v.match(/^(.*?)\s*-\s*[\d.]+$/);
-    return m ? m[1] : v;
+    const m = v.match(/^(.*?)\s*-\s*([\d.]+)$/);
+    if (!m || !isUruguai) return v;
+    const [, label, num] = m;
+    const usd = usdFromUyu(parseFloat(num));
+    return `${label} · $U ${num}${usd ? ` (≈ US$ ${usd})` : ""}`;
   };
 
   if (view === "minimal") {

@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import { MapPin, Clock, Phone } from "lucide-react";
 import SeoHead from "@/components/seo/SeoHead";
 import OrderButtons from "@/components/seo/OrderButtons";
@@ -79,6 +80,14 @@ export default function MontevideoHome() {
       <section className="max-w-7xl mx-auto px-5 pb-16">
         <h2 className="font-serif text-3xl md:text-4xl font-bold text-[#F2F2F2] mb-8">Qué vas a probar</h2>
         <DishGrid />
+        <div className="mt-10 text-center">
+          <Link
+            to="/uruguai/menu"
+            className="inline-block px-8 py-3.5 text-xs font-sans font-bold tracking-widest uppercase rounded-sm bg-gold text-[#0B0B0B] hover:shadow-[0_0_30px_rgba(212,175,55,0.4)] transition-all duration-300"
+          >
+            Ver el menú completo con precios
+          </Link>
+        </div>
       </section>
 
       <section className="max-w-7xl mx-auto px-5 pb-16">

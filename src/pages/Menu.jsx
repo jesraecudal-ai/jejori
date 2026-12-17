@@ -23,6 +23,18 @@ const categoryLabels = {
   promotions: "Promoções",
 };
 
+const categoryLabelsEs = {
+  dumplings: "Dumplings",
+  spring_rolls: "Arrolladitos (lumpia)",
+  buns_rice: "Panes al vapor",
+  soups: "Sopas",
+  noodles: "Fideos",
+  chicken: "Pollo",
+  rice_snacks: "Arroz y snacks",
+  desserts: "Postres",
+  promotions: "Promociones",
+};
+
 export default function Menu({ operationOverride }) {
   const [activeCategory, setActiveCategory] = useState("all");
   const [activeFilter, setActiveFilter] = useState(null);
@@ -35,6 +47,14 @@ export default function Menu({ operationOverride }) {
     queryKey: ["menuItems", op.key],
     queryFn: () => base44.entities.MenuItem.filter({ operation: op.key, is_available: true }, "sort_order", 200),
   });
+
+  const { data: fx } = useQuery({
+    queryKey: ["fxUyuUsd"],
+    queryFn: async () => (await base44.functions.invoke("fxUyuUsd")).data,
+    enabled: isUruguai,
+    staleTime: 12 * 60 * 60 * 1000,
+  });
+  const usdRate = isUruguai ? fx?.rate : null;
 
   const filtered = items.filter((item) => {
     if (!item.is_available && item.is_available !== undefined) return false;
@@ -74,6 +94,11 @@ export default function Menu({ operationOverride }) {
         {isUruguai && (
           <p className="text-gold font-sans text-sm tracking-widest uppercase mt-4">
             Pre-pedidos · delivery y retiro
+          </p>
+        )}
+        {isUruguai && (
+          <p className="text-[#F2F2F2]/40 font-sans text-xs mt-2">
+            Precios en pesos uruguayos (UYU), con referencia en dólares.
           </p>
         )}
         <div className="flex items-center justify-center gap-4 mt-6">
@@ -126,7 +151,7 @@ export default function Menu({ operationOverride }) {
                 </div>
                 <div className={view === "visual" ? "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6" : ""}>
                   {chefsPicks.map((item, i) => (
-                    <MenuCard key={item.id} item={item} index={i} view={view} isUruguai={isUruguai} />
+                    <MenuCard key={item.id} item={item} index={i} view={view} isUruguai={isUruguai} usdRate={usdRate} />
                   ))}
                 </div>
               </div>
@@ -136,17 +161,13 @@ export default function Menu({ operationOverride }) {
               <div key={cat} className="mb-16">
                 <div className="flex items-center gap-4 mb-8">
                   <h3 className="font-serif text-2xl font-bold text-gold">
-                    {isUruguai && cat === "desserts"
-                      ? "Postres"
-                      : isUruguai && cat === "promotions"
-                      ? "Promociones"
-                      : categoryLabels[cat] || cat}
+                    {(isUruguai ? categoryLabelsEs : categoryLabels)[cat] || cat}
                   </h3>
                   <div className="flex-1 h-px bg-ember/30" />
                 </div>
                 <div className={view === "visual" ? "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6" : ""}>
                   {catItems.map((item, i) => (
-                    <MenuCard key={item.id} item={item} index={i} view={view} isUruguai={isUruguai} />
+                    <MenuCard key={item.id} item={item} index={i} view={view} isUruguai={isUruguai} usdRate={usdRate} />
                   ))}
                 </div>
               </div>

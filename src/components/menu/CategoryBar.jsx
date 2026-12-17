@@ -24,6 +24,9 @@ const labelSets = {
   uruguai: {
     categories: [
       { key: "all", label: "Todos" },
+      { key: "dumplings", label: "Dumplings" },
+      { key: "spring_rolls", label: "Arrolladitos" },
+      { key: "buns_rice", label: "Panes al vapor" },
       { key: "desserts", label: "Postres" },
       { key: "promotions", label: "Promociones" },
     ],
