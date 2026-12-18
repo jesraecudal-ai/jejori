@@ -4,6 +4,7 @@ import { MapPin, Clock, Phone } from "lucide-react";
 import SeoHead from "@/components/seo/SeoHead";
 import OrderButtons from "@/components/seo/OrderButtons";
 import DishGrid from "@/components/seo/DishGrid";
+import CopyAddress from "@/components/seo/CopyAddress";
 import BlogLinks from "@/components/seo/BlogLinks";
 import { HOME, SITE } from "@/data/montevideoSeo";
 
@@ -102,10 +103,7 @@ export default function MontevideoHome() {
         <div className="max-w-7xl mx-auto px-5 py-12 grid grid-cols-1 md:grid-cols-3 gap-8">
           <div className="flex items-start gap-3">
             <MapPin size={18} className="text-gold mt-0.5 shrink-0" />
-            <div>
-              <p className="text-[#F2F2F2] font-medium">{SITE.street}</p>
-              <p className="text-[#F2F2F2]/50 text-sm">Montevideo, Uruguay</p>
-            </div>
+            <CopyAddress />
           </div>
           <div className="flex items-start gap-3">
             <Clock size={18} className="text-gold mt-0.5 shrink-0" />
