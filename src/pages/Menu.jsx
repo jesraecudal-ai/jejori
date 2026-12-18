@@ -98,7 +98,7 @@ export default function Menu({ operationOverride }) {
         )}
         {isUruguai && (
           <p className="text-[#F2F2F2]/40 font-sans text-xs mt-2">
-            Precios en pesos uruguayos (UYU), con referencia en dólares.
+            Precios para pedidos directos, en pesos uruguayos (UYU), con referencia en dólares.
           </p>
         )}
         <div className="flex items-center justify-center gap-4 mt-6">
