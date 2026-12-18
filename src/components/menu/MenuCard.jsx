@@ -1,5 +1,6 @@
 import React from "react";
 import { motion } from "framer-motion";
+import { guideFor } from "@/data/dishGuide";
 
 const tagColors = {
   popular: "bg-gold text-[#0B0B0B]",
@@ -17,6 +18,7 @@ const tagLabels = {
 
 export default function MenuCard({ item, index, view = "visual", isUruguai = false, usdRate = null }) {
   const usdFromUyu = (uyu) => (usdRate && uyu ? (uyu * usdRate).toFixed(2) : null);
+  const guide = guideFor(item.name);
 
   // Uruguay prices are in pesos (UYU), with a live USD reference.
   const priceDisplay = item.price
@@ -56,6 +58,12 @@ export default function MenuCard({ item, index, view = "visual", isUruguai = fal
               ))}
             </div>
             <p className="text-[#F2F2F2]/40 text-sm font-sans mb-2">{item.description}</p>
+            {guide && (
+              <p className="text-gold/40 text-xs font-sans leading-relaxed mb-2">
+                <span className="text-gold/70 font-semibold">{isUruguai ? "Qué es: " : "O que é: "}</span>
+                {isUruguai ? guide.es : guide.pt}
+              </p>
+            )}
             {item.cooking?.length > 0 && (
               <p className="text-gold/50 text-xs font-sans">{item.cooking.join(" · ")}</p>
             )}
@@ -136,6 +144,13 @@ export default function MenuCard({ item, index, view = "visual", isUruguai = fal
           {item.name}
         </h3>
         <p className="text-[#F2F2F2]/45 text-sm font-sans leading-relaxed mb-3 flex-1">{item.description}</p>
+
+        {guide && (
+          <p className="text-gold/40 text-xs font-sans leading-relaxed mb-3">
+            <span className="text-gold/70 font-semibold">{isUruguai ? "Qué es: " : "O que é: "}</span>
+            {isUruguai ? guide.es : guide.pt}
+          </p>
+        )}
 
         {item.cooking?.length > 0 && (
           <p className="text-gold/50 text-xs font-sans mb-3">{item.cooking.join(" · ")}</p>
