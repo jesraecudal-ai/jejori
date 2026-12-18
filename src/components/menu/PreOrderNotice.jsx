@@ -1,5 +1,5 @@
 import React from "react";
-import { MessageCircle, Clock, Info } from "lucide-react";
+import { MessageCircle, Clock, Info, Bike } from "lucide-react";
 import { SITE } from "@/data/montevideoSeo";
 
 export default function PreOrderNotice() {
@@ -19,6 +19,20 @@ export default function PreOrderNotice() {
           <p className="flex items-start gap-2 text-[#F2F2F2]/60 text-sm">
             <Clock size={15} className="text-gold shrink-0 mt-0.5" />
             No tenemos sala de espera: coordinamos el horario para que llegues justo cuando tu pedido esté listo.
+          </p>
+          <p className="flex items-start gap-2 text-[#F2F2F2]/60 text-sm">
+            <Bike size={15} className="text-gold shrink-0 mt-0.5" />
+            <span>
+              También estamos en{" "}
+              <a href={SITE.pedidosya} target="_blank" rel="noopener noreferrer" className="text-gold hover:underline">
+                PedidosYa
+              </a>{" "}
+              y{" "}
+              <a href={SITE.rappi} target="_blank" rel="noopener noreferrer" className="text-gold hover:underline">
+                Rappi
+              </a>{" "}
+              para delivery.
+            </span>
           </p>
         </div>
         <a
