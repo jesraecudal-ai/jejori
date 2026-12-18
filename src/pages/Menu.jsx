@@ -6,6 +6,7 @@ import CategoryBar from "../components/menu/CategoryBar";
 import ViewToggle from "../components/menu/ViewToggle";
 import MenuCard from "../components/menu/MenuCard";
 import PreOrderNotice from "../components/menu/PreOrderNotice";
+import DishGuide from "../components/menu/DishGuide";
 import GoldButton from "../components/shared/GoldButton";
 import { Loader2 } from "lucide-react";
 import { useOperation } from "@/lib/OperationContext";
@@ -110,6 +111,8 @@ export default function Menu({ operationOverride }) {
       </div>
 
       {isUruguai && <PreOrderNotice />}
+
+      <DishGuide isUruguai={isUruguai} />
 
       {/* Category Bar */}
       <CategoryBar
