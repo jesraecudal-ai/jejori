@@ -5,6 +5,7 @@ import { motion } from "framer-motion";
 import CategoryBar from "../components/menu/CategoryBar";
 import ViewToggle from "../components/menu/ViewToggle";
 import MenuCard from "../components/menu/MenuCard";
+import PreOrderNotice from "../components/menu/PreOrderNotice";
 import GoldButton from "../components/shared/GoldButton";
 import { Loader2 } from "lucide-react";
 import { useOperation } from "@/lib/OperationContext";
@@ -108,6 +109,8 @@ export default function Menu({ operationOverride }) {
         </div>
       </div>
 
+      {isUruguai && <PreOrderNotice />}
+
       {/* Category Bar */}
       <CategoryBar
         activeCategory={activeCategory}
@@ -183,7 +186,7 @@ export default function Menu({ operationOverride }) {
         </h2>
         <p className="text-[#F2F2F2]/50 font-sans mb-8">
           {isUruguai
-            ? "Aún no abrimos al público: pedí por PedidosYa o coordiná tu retiro por WhatsApp"
+            ? "Aún no abrimos al público: pedí por WhatsApp y te avisamos cuando esté listo. También podés pedir delivery por PedidosYa."
             : "Venha provar pessoalmente — nenhuma tela captura o aroma"}
         </p>
         {isUruguai ? (
