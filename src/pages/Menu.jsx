@@ -25,7 +25,7 @@ const categoryLabels = {
 
 const categoryLabelsEs = {
   dumplings: "Dumplings",
-  spring_rolls: "Arrolladitos (lumpia)",
+  spring_rolls: "Arrolladitos primavera",
   buns_rice: "Panes al vapor",
   soups: "Sopas",
   noodles: "Fideos",

@@ -16,7 +16,11 @@ export default function SeoNavbar() {
 
   useEffect(() => setOpen(false), [location.pathname]);
 
-  const links = [{ label: "Inicio", path: "/" }, ...dishes.map((d) => ({ label: d.navLabel, path: d.path }))];
+  const links = [
+    { label: "Inicio", path: "/" },
+    { label: "Menú", path: "/uruguai/menu" },
+    ...dishes.map((d) => ({ label: d.navLabel, path: d.path })),
+  ];
 
   return (
     <nav
@@ -30,7 +34,7 @@ export default function SeoNavbar() {
           <span className="font-serif text-lg text-gold hidden sm:block">Jejori</span>
         </Link>
 
-        <div className="hidden lg:flex items-center gap-6">
+        <div className="hidden lg:flex items-center gap-4 xl:gap-6">
           {links.map((l) => (
             <Link
               key={l.path}

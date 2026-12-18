@@ -151,7 +151,7 @@ export const dishes = [
   {
     slug: "arrolladitos-de-cerdo-lumpia",
     path: "/arrolladitos-de-cerdo-lumpia",
-    navLabel: "Arrolladitos de cerdo",
+    navLabel: "Arrolladitos primavera",
     title: "Arrolladitos de cerdo (lumpia) en Montevideo | Jejori",
     description:
       "Lumpia filipina: arrolladitos de cerdo crujientes hechos a mano en Montevideo. Pedí por 6 o 9 piezas en PedidosYa y Rappi.",
