@@ -4,6 +4,9 @@ import { MapPin, Clock, Phone, Instagram } from "lucide-react";
 import { dishes, SITE } from "@/data/montevideoSeo";
 
 export default function LocalFooter() {
+  // Visitors in Uruguay only get the Uruguayan site, so no Brazil switcher.
+  const showBrasilLink = Intl.DateTimeFormat().resolvedOptions().timeZone !== "America/Montevideo";
+
   return (
     <footer className="bg-[#0B0B0B] border-t border-[#D4AF37]/10">
       <div className="max-w-7xl mx-auto px-5 py-14">
@@ -97,9 +100,11 @@ export default function LocalFooter() {
           <p className="text-[#F2F2F2]/30 text-xs">
             © {new Date().getFullYear()} {SITE.name} · Montevideo, Uruguay
           </p>
-          <Link to="/elegir-casa" className="text-[#F2F2F2]/30 hover:text-gold text-xs uppercase tracking-widest transition-colors">
-            Jejori Brasil
-          </Link>
+          {showBrasilLink && (
+            <Link to="/elegir-casa" className="text-[#F2F2F2]/30 hover:text-gold text-xs uppercase tracking-widest transition-colors">
+              Jejori Brasil
+            </Link>
+          )}
         </div>
       </div>
     </footer>

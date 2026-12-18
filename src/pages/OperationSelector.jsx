@@ -61,7 +61,9 @@ export default function OperationSelector() {
   const navigate = useNavigate();
   const { setOperation } = useOperation();
   const timerRef = useRef(null);
-  const branches = allBranches;
+  const [detectedOp, setDetectedOp] = useState(() => timezoneToOperation());
+  // Visitors detected in Uruguay only ever see the Uruguayan branch.
+  const branches = detectedOp === "uruguai" ? allBranches.filter((b) => b.operationKey === "uruguai") : allBranches;
 
   const go = (op) => {
     if (timerRef.current) {
@@ -93,8 +95,10 @@ export default function OperationSelector() {
   useEffect(() => {
     let cancelled = false;
 
+    const hint = timezoneToOperation();
     const remembered = readOpCookie();
-    if (remembered) {
+    // A remembered Brazilian branch never overrides a visitor we detect in Uruguay.
+    if (remembered === "uruguai" || (remembered === "brasil" && hint !== "uruguai")) {
       setOperation(remembered);
       navigate(`/${remembered}`);
       return;
@@ -110,12 +114,13 @@ export default function OperationSelector() {
       .then((res) => res.json())
       .then((data) => {
         ipOp = countryToOperation(data?.country_code);
+        if (ipOp) setDetectedOp(ipOp);
       })
       .catch(() => {});
 
     timerRef.current = setTimeout(() => {
       if (cancelled) return;
-      const opKey = ipOp || timezoneToOperation();
+      const opKey = ipOp || hint;
       if (opKey) go(opKey);
     }, FLASH_MS);
 
@@ -148,16 +153,22 @@ export default function OperationSelector() {
           transition={{ duration: 0.6 }}
           className="font-serif text-3xl md:text-5xl font-bold text-[#F2F2F2]"
         >
-          Escolha sua <span className="text-gold">casa</span>
+          {detectedOp === "uruguai" ? "Elegí tu" : "Escolha sua"} <span className="text-gold">casa</span>
         </motion.h1>
         <p className="text-[#F2F2F2]/45 font-sans text-sm md:text-base mt-3 tracking-wider">
-          Todos os endereços do Jejori · Todas las direcciones de Jejori
+          {detectedOp === "uruguai"
+            ? "La dirección de Jejori en Montevideo"
+            : "Todos os endereços do Jejori · Todas las direcciones de Jejori"}
         </p>
       </div>
 
       {/* grid */}
       <div className="relative z-10 flex-1 px-6 pb-16">
-        <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div
+          className={`mx-auto grid grid-cols-1 gap-6 ${
+            branches.length === 1 ? "max-w-md" : "max-w-6xl md:grid-cols-2 lg:grid-cols-3"
+          }`}
+        >
           {branches.map((branch, i) => (
             <motion.a
               href={`/${branch.operationKey}`}
