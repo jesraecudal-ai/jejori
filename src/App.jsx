@@ -15,6 +15,8 @@ import MontevideoHome from './pages/MontevideoHome';
 import DishPage from './pages/DishPage';
 import BlogMejoresDimSum from './pages/BlogMejoresDimSum';
 import BlogPostSeo from './pages/BlogPostSeo';
+import Nosotros from './pages/Nosotros';
+import Contacto from './pages/Contacto';
 import BrazilLanding from './pages/BrazilLanding';
 import UruguayLanding from './pages/UruguayLanding';
 import Menu from './pages/Menu';
@@ -53,6 +55,8 @@ const AuthenticatedApp = () => {
         <Route path="/siopao" element={<DishPage slug="siopao" />} />
         <Route path="/xiao-long-bao" element={<DishPage slug="xiao-long-bao" />} />
         <Route path="/arrolladitos-de-cerdo-lumpia" element={<DishPage slug="arrolladitos-de-cerdo-lumpia" />} />
+        <Route path="/nosotros" element={<Nosotros />} />
+        <Route path="/contacto" element={<Contacto />} />
         <Route path="/blog/mejores-dim-sum-montevideo" element={<BlogMejoresDimSum />} />
         <Route path="/blog/donde-comer-comida-asiatica-montevideo" element={<BlogPostSeo slug="donde-comer-comida-asiatica-montevideo" />} />
         <Route path="/blog/comida-filipina-montevideo" element={<BlogPostSeo slug="comida-filipina-montevideo" />} />
