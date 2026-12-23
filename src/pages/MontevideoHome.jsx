@@ -42,7 +42,7 @@ export default function MontevideoHome() {
     <div>
       <SeoHead title={HOME.title} description={HOME.description} path="/" jsonLd={restaurantJsonLd} />
 
-      <section className="relative min-h-[78vh] flex items-end pt-24">
+      <section className="relative min-h-[78vh] flex flex-col justify-between pt-24 pb-12">
         <img
           src={HOME.heroImage}
           alt={HOME.heroAlt}
@@ -51,7 +51,13 @@ export default function MontevideoHome() {
           className="absolute inset-0 w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-[#0B0B0B] via-[#0B0B0B]/70 to-[#0B0B0B]/30" />
-        <div className="relative z-10 max-w-5xl mx-auto px-5 pb-16 w-full">
+        <div className="relative z-10 max-w-5xl mx-auto px-5 w-full">
+          <BigPedidosyaButton />
+          <p className="text-[#F2F2F2]/45 text-xs font-sans mt-3">
+            Delivery a domicilio en Montevideo · abre la app de PedidosYa
+          </p>
+        </div>
+        <div className="relative z-10 max-w-5xl mx-auto px-5 w-full">
           <p className="text-gold text-[11px] font-sans font-bold tracking-[0.3em] uppercase mb-4">
             Pre-pedidos · Centro de Montevideo · Av. Uruguay 1453
           </p>
@@ -62,12 +68,6 @@ export default function MontevideoHome() {
             Gyozas, siomai, siopao, xiao long bao y arrolladitos de cerdo, armados a mano todos los días. Por ahora
             solo pre-pedidos: delivery por PedidosYa o Rappi y retiro por WhatsApp.
           </p>
-          <div className="mt-8">
-            <BigPedidosyaButton />
-            <p className="text-[#F2F2F2]/45 text-xs font-sans mt-3">
-              Delivery a domicilio en Montevideo · abre la app de PedidosYa
-            </p>
-          </div>
           <div className="mt-6">
             <OrderButtons />
           </div>
