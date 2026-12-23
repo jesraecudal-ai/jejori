@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import { MapPin, Clock, Phone } from "lucide-react";
 import SeoHead from "@/components/seo/SeoHead";
 import OrderButtons from "@/components/seo/OrderButtons";
+import BigPedidosyaButton from "@/components/seo/BigPedidosyaButton";
 import DishGrid from "@/components/seo/DishGrid";
 import CopyAddress from "@/components/seo/CopyAddress";
 import BlogLinks from "@/components/seo/BlogLinks";
@@ -62,6 +63,12 @@ export default function MontevideoHome() {
             solo pre-pedidos: delivery por PedidosYa o Rappi y retiro por WhatsApp.
           </p>
           <div className="mt-8">
+            <BigPedidosyaButton />
+            <p className="text-[#F2F2F2]/45 text-xs font-sans mt-3">
+              Delivery a domicilio en Montevideo · abre la app de PedidosYa
+            </p>
+          </div>
+          <div className="mt-6">
             <OrderButtons />
           </div>
         </div>
